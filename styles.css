@@ -1,0 +1,82 @@
+/* General Page Styling */
+body {
+  font-family: Arial, sans-serif;
+  background: white;
+  margin: 0;
+  padding: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Timeline Container */
+.timeline {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative;
+  width: 95%;
+  max-width: 1200px;
+  background: #f8f8f8;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+  padding: 50px 30px;
+}
+
+/* Horizontal Line */
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 50px;
+  left: 2%;     /* line starts closer to the left edge */
+  width: 97%;   /* line extends more to the right */
+  height: 3px;
+  background:linear-gradient(47deg, #00bcd4, rgba(108, 187, 130, 1));
+  z-index: 1;
+}
+
+
+/* Each Timeline Item */
+.timeline-item {
+  position: relative;
+  text-align: center;
+  width: 22%;
+  padding-top: 15px; /* spacing below the line */
+}
+.desc-box {
+  background:  white;
+  height: 160px;
+  width:90px
+  border-radius: 6px;
+}
+
+
+
+/* Blue Dots */
+.timeline-item .dot {
+  width: 20px;
+  height: 20px;
+  background: #00bcd4;
+  border-radius: 50%;
+  position: absolute;
+  top: -35px; /* aligns center with the line */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+/* Years */
+.timeline-item h3 {
+  color: #00bcd4;
+  margin-bottom: 0px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Description */
+.timeline-item p {
+  color: #444;
+  font-size: 22px;   /* 👈 bigger text */
+  line-height: 1.6;  /* adjust spacing */
+}
+
